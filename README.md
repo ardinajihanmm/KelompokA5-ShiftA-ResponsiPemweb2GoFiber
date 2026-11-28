@@ -1,4 +1,4 @@
-# EventDesk — Sistem Informasi Manajemen Kegiatan Organisasi
+## EventDesk — Sistem Informasi Manajemen Kegiatan Organisasi
 > Kelola divisi, kegiatan, dan tugas organisasi dalam satu platform.
 
 ---
@@ -14,13 +14,11 @@
 
 ## 👥 Anggota Kelompok
 
-| No | Nama Lengkap | NIM | Shift Awal | Shift Akhir | Jobdesk / Kontribusi | Link Video Penjelasan |
-|---|---|---|---|---|---|---|
-| 1 | [Nama Anggota 1] | [NIM] | [Isi shift awal] | Shift A | Inisialisasi proyek Go Fiber dan React, konfigurasi MySQL dan GORM, CRUD Divisi (backend dan frontend), dashboard, layout, Axios, CORS, dan integrasi akhir. Endpoint: `/api/status`, `/api/divisi`, serta integrasi router. Halaman: Landing, Dashboard, dan Divisi. | [Isi link YouTube] |
-| 2 | [Nama Anggota 2] | [NIM] | [Isi shift awal] | Backend autentikasi (register, login, profil, JWT, bcrypt, middleware auth dan role), CRUD Kegiatan (backend dan frontend), relasi, Preload, pagination, pencarian dan filter. Endpoint: `/api/auth/*`, `/api/users`, `/api/kegiatan`. Halaman: Kegiatan. | [Isi link YouTube] |
-| 3 | [Nama Anggota 3] | [NIM] | [Isi shift awal] | CRUD Tugas (backend dan frontend), relasi dan kepemilikan tugas, komponen CRUD bersama, autentikasi frontend, AuthContext dan ProtectedRoute. Endpoint: `/api/tugas`. Halaman: Tugas, Login, Register dan Profil. | [Isi link YouTube] |
-
-Integrasi, pengujian akhir, deployment, dan dokumentasi dilakukan bersama. Setiap anggota bertanggung jawab atas pengembangan, validasi, pengujian, dan penjelasan kode sesuai jobdesk masing-masing. Perubahan kode dicatat melalui akun GitHub masing-masing.
+| No | Nama Lengkap | NIM | Shift Awal | Shift Akhir | Jobdesk / Kontribusi | Endpoint atau Halaman yang Dikerjakan | Link Video Penjelasan |
+|---|---|---|---|---|---|---|---|
+| 1 | Ardina Jihan Mariska | H1H024018 | Shift A | Shift A | Inisialisasi proyek Go Fiber v3 dan React Vite, konfigurasi MySQL dan GORM, CRUD Divisi (backend dan frontend), Landing Page, Dashboard, sidebar, navbar, layout dan styling, konfigurasi Axios dan CORS, serta integrasi akhir migrasi database, routing API, dan routing frontend (ZIP 4). | `/api/status`, `/api/divisi`, `/api/divisi/:id`; Landing Page (`/`), Dashboard (`/dashboard`), Divisi (`/divisi`); konfigurasi router dan integrasi aplikasi. | [Isi link YouTube] |
+| 2 | [Nama Anggota 2] | [NIM] | [Isi shift awal] | Shift A | Backend autentikasi (registrasi, login, profil, JWT, bcrypt, middleware autentikasi dan role), CRUD Kegiatan (backend dan frontend), relasi database, GORM Preload, pagination, pencarian, dan filter. | `/api/auth/register`, `/api/auth/login`, `/api/auth/profile`, `/api/users`, `/api/kegiatan`, `/api/kegiatan/:id`; halaman Kegiatan. | [Isi link YouTube] |
+| 3 | [Nama Anggota 3] | [NIM] | [Isi shift awal] | CRUD Tugas (backend dan frontend), relasi kegiatan dan pengguna, penanggung jawab, deadline, status dan hak akses berdasarkan kepemilikan tugas, komponen CRUD bersama, autentikasi frontend (login, register, profil, logout), AuthContext, ProtectedRoute, serta implementasi middleware rate limiting sebagai fitur keamanan tambahan. | `/api/tugas`, `/api/tugas/:id`; halaman Tugas, Login, Register, dan Profil; middleware rate limiting. | [Isi link YouTube] |
 
 ---
 
@@ -53,6 +51,7 @@ Melalui EventDesk, admin dapat mengelola data divisi, kegiatan, dan tugas, sedan
 - **Modul Tugas:** CRUD tugas, penentuan kegiatan dan penanggung jawab, deadline, deskripsi, status pengerjaan, serta pembatasan hak akses berdasarkan kepemilikan tugas.
 - **Integrasi Frontend:** Axios, protected route, Bearer token, indikator loading, pesan berhasil/gagal, pesan validasi dari API, serta pengalihan ke halaman login saat menerima respons 401.
 - **Standar API:** RESTful API, validasi input, format respons JSON konsisten, global error handler, middleware recover, logger, dan CORS.
+- **Rate Limiting (fitur tambahan):** pembatasan laju request melalui middleware untuk mengurangi risiko permintaan berlebihan pada API.
 
 #### Hak Akses Pengguna
 
@@ -269,7 +268,6 @@ Lakukan pengujian registrasi, login, profil, logout, tiga CRUD dari frontend, re
 | Frontend | [Isi URL HTTPS frontend setelah deployment] |
 | Backend | [Isi URL HTTPS backend setelah deployment] |
 
-Status deployment: belum dikonfirmasi. Setelah deployment, sesuaikan `VITE_API_URL`, `CORS_ORIGIN`, konfigurasi database produksi, `PORT`, dan `JWT_SECRET`. Pastikan URL tetap aktif hingga penilaian selesai serta pengujian kedua role berhasil melalui URL produksi.
 
 ---
 
