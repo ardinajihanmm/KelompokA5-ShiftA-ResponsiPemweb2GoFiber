@@ -276,7 +276,7 @@ Lakukan pengujian registrasi, login, profil, logout, tiga CRUD dari frontend, re
 
 | Role | Email | Password |
 |---|---|---|
-| Admin | [Isi email akun demo admin yang aktif] | [Isi password khusus akun demo] |
+| Admin |admin@eventdesk.com|EventDeskAdmin123|
  Akun anggota dapat dibuat melalui halaman Register.
 
 ---
@@ -285,4 +285,3 @@ Lakukan pengujian registrasi, login, profil, logout, tiga CRUD dari frontend, re
 
 **Link YouTube:** [Isi tautan video kelompok dengan visibilitas Public atau Unlisted]
 
-Video mencakup pengenalan aplikasi, demo melalui URL produksi, serta penjelasan kode dan jobdesk masing-masing anggota. Nama dan wajah anggota ditampilkan ketika menjelaskan bagian yang dikerjakan.
