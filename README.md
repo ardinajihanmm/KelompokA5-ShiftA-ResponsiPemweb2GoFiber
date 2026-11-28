@@ -14,8 +14,6 @@
 
 ## 👥 Anggota Kelompok
 
-## 👥 Anggota Kelompok
-
 | No | Nama Lengkap | NIM | Shift Awal | Shift Akhir | Jobdesk / Kontribusi | Endpoint atau Halaman yang Dikerjakan | Link Video Penjelasan |
 |---|---|---|---|---|---|---|---|
 | 1 | Ardina Jihan Mariska | H1H024018 | Shift A | Shift A | Inisialisasi proyek Go Fiber v3 dan React Vite, konfigurasi MySQL dan GORM, CRUD Divisi (backend dan frontend), validasi dan standar REST API, pengembangan Dashboard (statistik divisi, kegiatan dan tugas, progres kegiatan dan tugas, tugas terdekat, Sky Clock), redesign UI/UX, sidebar desktop, navigasi mobile, layout responsif, Axios, CORS, integrasi akhir migrasi database, seeding admin, routing API dan frontend (ZIP 4), serta dokumentasi README. | `/api/status`, `/api/divisi`, `/api/divisi/:id`; Dashboard (`/dashboard`), Divisi (`/divisi`); konfigurasi router, layout dan integrasi aplikasi. | [Isi link YouTube] |
