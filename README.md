@@ -1,4 +1,4 @@
-## EventDesk — Sistem Informasi Manajemen Kegiatan Organisasi
+## EventDesk - Sistem Informasi Manajemen Kegiatan Organisasi
 > Kelola divisi, kegiatan, dan tugas organisasi dalam satu platform.
 
 ---
