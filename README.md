@@ -17,8 +17,8 @@
 | No | Nama Lengkap | NIM | Shift Awal | Shift Akhir | Jobdesk / Kontribusi | Endpoint atau Halaman yang Dikerjakan | Link Video Penjelasan |
 |---|---|---|---|---|---|---|---|
 | 1 | Ardina Jihan Mariska | H1H024018 | Shift B | Shift A | Inisialisasi proyek Go Fiber v3 dan React Vite, konfigurasi MySQL dan GORM, CRUD Divisi (backend dan frontend), validasi dan standar REST API, pengembangan Dashboard (statistik divisi, kegiatan dan tugas, progres kegiatan dan tugas, tugas terdekat, Sky Clock), redesign UI/UX, sidebar desktop, navigasi mobile, layout responsif, Axios, CORS, integrasi akhir migrasi database, seeding admin, routing API dan frontend (ZIP 4), serta dokumentasi README. | `/api/status`, `/api/divisi`, `/api/divisi/:id`; Dashboard (`/dashboard`), Divisi (`/divisi`); konfigurasi router, layout dan integrasi aplikasi. | [Isi link YouTube] |
-| 2 | Maharani Tri Wahyuningrum | [NIM] | [Isi shift awal] | Shift A | Backend autentikasi (registrasi, login, profil, JWT, bcrypt, middleware autentikasi dan role), CRUD Kegiatan (backend dan frontend), relasi database, GORM Preload, pagination, pencarian, filter, serta automated testing middleware autentikasi dan role. | `/api/auth/register`, `/api/auth/login`, `/api/auth/profile`, `/api/users`, `/api/kegiatan`, `/api/kegiatan/:id`; halaman Kegiatan. | [Isi link YouTube] |
-| 3 | Nurul Maftuhah | [NIM] | [Isi shift awal] | Shift A | CRUD Tugas (backend dan frontend), relasi kegiatan dan pengguna, penanggung jawab, deadline, status dan hak akses berdasarkan kepemilikan tugas, komponen CRUD bersama (ResourcePage), tanggung jawab pengembangan dan penyempurnaan Landing Page, autentikasi frontend (login, register, profil, logout), AuthContext, ProtectedRoute, serta implementasi middleware rate limiting sebagai fitur keamanan tambahan. | `/api/tugas`, `/api/tugas/:id`; Landing Page (`/`), halaman Tugas, Login, Register, dan Profil; middleware rate limiting pada `/api/auth/login`. | [Isi link YouTube] |
+| 2 | Maharani Tri Wahyuningrum | [H1H024012] | [B] | Shift A | Backend autentikasi (registrasi, login, profil, JWT, bcrypt, middleware autentikasi dan role), CRUD Kegiatan (backend dan frontend), relasi database, GORM Preload, pagination, pencarian, filter, serta automated testing middleware autentikasi dan role. | `/api/auth/register`, `/api/auth/login`, `/api/auth/profile`, `/api/users`, `/api/kegiatan`, `/api/kegiatan/:id`; halaman Kegiatan. | [Isi link YouTube] |
+| 3 | Nurul Maftuhah | [H1H024002] | [A] | Shift A | CRUD Tugas (backend dan frontend), relasi kegiatan dan pengguna, penanggung jawab, deadline, status dan hak akses berdasarkan kepemilikan tugas, komponen CRUD bersama (ResourcePage), tanggung jawab pengembangan dan penyempurnaan Landing Page, autentikasi frontend (login, register, profil, logout), AuthContext, ProtectedRoute, serta implementasi middleware rate limiting sebagai fitur keamanan tambahan. | `/api/tugas`, `/api/tugas/:id`; Landing Page (`/`), halaman Tugas, Login, Register, dan Profil; middleware rate limiting pada `/api/auth/login`. | [Isi link YouTube] |
 
 
 ---
@@ -266,8 +266,7 @@ Lakukan pengujian registrasi, login, profil, logout, tiga CRUD dari frontend, re
 
 | Layanan | URL |
 |---|---|
-| Frontend | [Isi URL HTTPS frontend setelah deployment] |
-| Backend | [Isi URL HTTPS backend setelah deployment] |
+| Frontend backend | https://aa5.athafa.cloud |
 
 
 ---
@@ -276,13 +275,12 @@ Lakukan pengujian registrasi, login, profil, logout, tiga CRUD dari frontend, re
 
 | Role | Email | Password |
 |---|---|---|
-| Admin | [Isi email akun demo admin yang aktif] | [Isi password khusus akun demo] |
+| Admin | admin@eventdesk.com | EventDeskAdmin123 |
  Akun anggota dapat dibuat melalui halaman Register.
 
 ---
 
 ## 🎥 Video Presentasi
 
-**Link YouTube:** [Isi tautan video kelompok dengan visibilitas Public atau Unlisted]
+**Link YouTube:** (https://youtu.be/p1f-EmXR-D8)
 
-Video mencakup pengenalan aplikasi, demo melalui URL produksi, serta penjelasan kode dan jobdesk masing-masing anggota. Nama dan wajah anggota ditampilkan ketika menjelaskan bagian yang dikerjakan.
