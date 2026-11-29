@@ -282,5 +282,5 @@ Lakukan pengujian registrasi, login, profil, logout, tiga CRUD dari frontend, re
 
 ## 🎥 Video Presentasi
 
-**Link YouTube:** [Isi tautan video kelompok dengan visibilitas Public atau Unlisted]
+**Link YouTube:** (https://youtu.be/p1f-EmXR-D8)
 
