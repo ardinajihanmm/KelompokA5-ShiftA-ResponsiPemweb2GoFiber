@@ -275,7 +275,7 @@ Lakukan pengujian registrasi, login, profil, logout, tiga CRUD dari frontend, re
 
 | Role | Email | Password |
 |---|---|---|
-| Admin | admin@eventdesk.com | EventDeskAdmin123 |
+| Admin | admineventdesk123 |  |
  Akun anggota dapat dibuat melalui halaman Register.
 
 ---
